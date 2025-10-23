@@ -1,0 +1,26 @@
+{
+  "name": "@2po/ai-sdk-streaming-example-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/server.ts",
+  "scripts": {
+    "dev": "tsx --env-file=.env --watch src/server.ts",
+    "start": "tsx --env-file=.env src/server.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "packageManager": "pnpm@10.19.0",
+  "dependencies": {
+    "@ai-sdk/openai": "catalog:",
+    "ai": "catalog:",
+    "cors": "catalog:",
+    "express": "catalog:"
+  },
+  "devDependencies": {
+    "@types/cors": "catalog:",
+    "@types/express": "catalog:",
+    "@types/node": "catalog:",
+    "tsx": "catalog:",
+    "typescript": "catalog:"
+  }
+}

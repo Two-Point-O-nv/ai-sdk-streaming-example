@@ -1,0 +1,7 @@
+.idea
+.turbo
+dist
+node_modules
+.env
+.next
+.DS_Store
